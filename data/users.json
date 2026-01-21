@@ -1,0 +1,14 @@
+[
+  {
+    "username": "anjimdead",
+    "password": "anjimdead",
+    "expirationDate": "2026-01-22T03:52:00.000Z",
+    "maxUsers": 1,
+    "isBanned": false,
+    "hwid": null,
+    "timesUsed": 1,
+    "createdAt": "2026-01-21T03:52:26.891Z",
+    "lastLoginTime": "2026-01-21T03:52:33.048Z",
+    "lastLoginIp": "192.168.1.6"
+  }
+]
